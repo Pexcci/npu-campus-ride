@@ -1,6 +1,8 @@
 # 西北工业大学 · 校园骑行
 
-[打开校园](https://pexcci.github.io/npu-campus-ride/)
+[进入三维校园](https://pexcci.github.io/npu-campus-ride/)　·　[手机轻量版](https://pexcci.github.io/npu-campus-ride/lite.html)
+
+轻量版不依赖 WebGL，适合网络较慢或浏览器图形性能受限的手机。它在二维校园图上展示骑行位置、方向、速度和里程。点选地图可换位置。
 
 打开即可在西安长安校区和友谊校区自由骑行。手机可使用屏幕两侧的控制键，按住右边上箭头前进，同时按左侧按钮转弯。
 
